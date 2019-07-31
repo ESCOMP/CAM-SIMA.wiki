@@ -1,0 +1,13 @@
+Welcome to the Community Atmosphere Model (CAM) Developmental and Experimental iNfrastructure (CAMDEN) wiki!  This repository is a storage place and sandbox for new or experimental infrastructure additions and modifications to CAM that are still under development, and thus are not ready to be moved into the official CAM repository.
+
+## CAMDEN documentation
+
+Coming soon!
+
+## CAMDEN development workflow
+
+A CAMDEN development workflow should ideally follow the same workflow as CAM itself, which can be found here:
+
+[CAM Development Workflow](https://github.com/gold2718/CAM/wiki/CAM-Development-Workflow-in-GitHub)
+
+However, it is possible that the CAMDEN workflow might diverge from CAM's in the future, depending on developer needs and preferences, at which point this page will be updated.
