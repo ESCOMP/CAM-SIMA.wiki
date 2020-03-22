@@ -8,6 +8,6 @@ Coming soon!
 
 A CAMDEN development workflow should ideally follow the same workflow as CAM itself, which can be found here:
 
-[CAM Development Workflow](https://github.com/gold2718/CAM/wiki/CAM-Development-Workflow-in-GitHub)
+[CAM Development Workflow](https://github.com/ESCOMP/CAM/wiki/CAM-Development-Workflow-in-GitHub)
 
 However, it is possible that the CAMDEN workflow might diverge from CAM's in the future, depending on developer needs and preferences, at which point this page will be updated.
