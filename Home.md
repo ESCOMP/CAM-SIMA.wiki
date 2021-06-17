@@ -2,7 +2,8 @@ Welcome to the Community Atmosphere Model (CAM) Developmental and Experimental i
 
 ## CAMDEN documentation
 
-Coming soon!
+- [Metadata Standard Names (v0.1.0)](https://github.com/NCAR/CAMDEN/wiki/Metadata-standard-names)
+- More coming soon!
 
 ## CAMDEN development workflow
 
