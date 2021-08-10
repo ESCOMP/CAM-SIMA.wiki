@@ -22,6 +22,9 @@ The order represents the runtime ordering of steps.
     - Name of chemistry suite to run (always contained in physics?)
     - WACCM-X option (if any, needed by dycore)
     - Gravity wave options (needed by dycore)
+1. Register constituents
+    - Database of all constituents
+    - Set up advected species information
 1. Initialize model grids
 
 ## CAM Run Sequence
