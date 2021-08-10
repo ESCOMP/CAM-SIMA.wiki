@@ -12,7 +12,7 @@ The order represents the runtime ordering of steps.
     - `initial_run`: `.true.` if this is an initial run
     - `restart_run`: `.true.` if this is a restart run
     - `branch_run`: `.true.` if this is a branch run
-    - aqua_planet: `.true. if this is an aqua_planet run
+    - `aqua_planet`: `.true.` if this is an aqua_planet run
     - `brnch_retain_casename`: `.true. if this is a branch run and the branch case name should be reused.
 1. Set orbital parameters
 1. Initialize the CAM time manager
