@@ -12,3 +12,11 @@ A CAMDEN development workflow should ideally follow the same workflow as CAM its
 [CAM Development Workflow](https://github.com/ESCOMP/CAM/wiki/CAM-Development-Workflow-in-GitHub)
 
 However, it is possible that the CAMDEN workflow might diverge from CAM's in the future, depending on developer needs and preferences, at which point this page will be updated.
+
+## Git and GitHub
+
+The links below are written for CAM, however, you should be able to use `NCAR` in place of `ESCCOMP` and `CAMDEN` in place of `CAM`.
+
+- [Git and GitHub](https://github.com/ESCOMP/CAM/wiki/git-and-GitHub)
+- [Git and GitHub FAQ](https://github.com/ESCOMP/CAM/wiki/git-and-GitHub-FAQ)
+- [CAM Coding Standards](https://github.com/ESCOMP/CAM/wiki/CAM-Coding-Standards)
