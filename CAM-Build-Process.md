@@ -9,4 +9,9 @@ In order to describe the build process, we need to define several source and bui
 - `<bldroot>`: The location of CAM generated code and compiled code (`.o` and `.mod`). See `atm/obj` under `./xmlquery OBJROOT`.
 
 1. Create a `ConfigCAM` object, used to store build configuration information. Code in `<srcroot>/cime_config/cam_config.py`
-2. x
+    - Inputs:
+        - `<case>`: A CIME case object
+        - `<case_log>`: A python logger
+2. Generate CAM source code. This sequence has several steps, each of which is performed if any of its inputs has changed.
+    1. Create a `BuildCacheCAM` object (`<srcroot>/cime_config/cam_build_cache.py`).
+        - `<build_cache>`: an optional cache file (created by previous build). This file is created in the the case build directory (bld/atm/obj).
