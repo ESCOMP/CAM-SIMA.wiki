@@ -24,5 +24,5 @@ In order to describe the build process, we need to define several source and bui
 
 ## CAMDEN source and namelist generation (buildnml) workflow:
 
-![buildnml_workflow](CAMDEN_buildnml_workflow.pdf)
+![buildnml workflow](CAMDEN_buildnml_workflow.jpg)
 
