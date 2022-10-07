@@ -26,3 +26,10 @@ In order to describe the build process, we need to define several source and bui
 
 ![buildnml workflow](CAMDEN_buildnml_workflow.jpg)
 
+The diagram above displays everything that occurs when CAMDEN's `buildnml` is called by CIME, which occurs after the user calls `preview_namelists`, `case.build`, or `case.submit`.
+
+All blue boxes represent source code, and are listed as "source file: function/object used", and all objects or functions that have a "+" are automatically tested whenever a Pull Request is opened, updated, or merged.  
+
+All orange boxes are input files that are used by the code, while all green boxes are output files that are generated.  It is important to note that additional files are generated as well, specifically a build cache and a CCPP datatable, but those files are used internally in the build scripts shown here and not by the final model executable, and thus aren't listed here.
+
+Finally, the arrows show the order of operations, starting with `buildnml`, with the top two source code boxes representing python classes that are used by the functions/objects directly below them.
