@@ -6,6 +6,7 @@ Motivated by the Singletrack project (a precursor to [SIMA](https://sima.ucar.ed
 - [Modularity](#modularity)
 - [Run-time data checking](#run-time-data-checking)
 - [Efficient offline testing and simulation](#efficient-offline-testing-and-simulation)
+- [Software Quality Control](#software-quality-control)
 
 ***
 
@@ -21,4 +22,19 @@ In order to continue to allow CAM to grow without an ever increasing cost of bri
 - Support for multiple namelists. This allows modular components to contain their own namelist (run-time configuration options). The active namelists are combined to produce atm_in.
 - Flexible handling of constituent information. Modular components can provide constituent information via metadata (if component is a CCPP scheme) or at run time.
 ## Run-time data checking
+CAM needs data to run but the data needs vary with the simulation. The new infrastructure facilitates this.
+- Before running physics, the new infrastructures queries the physics suite as to what input fields are required (using a CCPP interface). Then it makes sure that all of these fields have been initialized or reads the values from the initial data file. Any uninitialized fields that are not found on the initial data file will trigger a run-time error.
 ## Efficient offline testing and simulation
+CAM currently has a few ways to run offline testing (e.g., SCAM, PORT). The new infrastructure builds these capabilities in for more efficient and flexible use.
+- The new infrastructure has the ability to run without a dycore.
+- Offline mode (NULL dycore) can be run with any number of columns.
+- Offline mode does not required gridded input.
+## Software Quality Control
+To enable efficient quality control, the new infrastructure implements a number of continuous integration (CI) techniques.
+- To implement all the flexibility mentioned above, the new infrastructure makes extensive use of python scripts.
+    - Python scripts make extensive use of python doctests (for simpler tests).
+    - There are python unit tests to cover more complicated situations.
+    - Python tests can easily be run by hand but are also automatically run on GitHub
+- The new infrastructure will use offline mode (see above) to run many physics configurations quickly without requiring large machines.
+    - This will enable quick testing during development on a laptop.
+    - We hope many of these tests can also be run automatically on GitHub.
