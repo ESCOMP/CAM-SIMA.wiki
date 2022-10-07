@@ -21,3 +21,8 @@ In order to describe the build process, we need to define several source and bui
         - Create metadata file with namelist variables
         - Create namelist-reading module (to go with metadata file).
     1. Call the CCPP Framework to generate glue code (CAPS), (if required).
+
+## CAMDEN source and namelist generation (buildnml) workflow:
+
+![buildnml_workflow](CAMDEN_buildnml_workflow.pdf)
+
