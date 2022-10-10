@@ -13,7 +13,7 @@ In order to describe the build process, we need to define several source and bui
         - `<case>`: A CIME case object
         - `<case_log>`: A python logger, which is usually created by CIME itself.
     - Outputs:
-        - `config_dict`: A dictionary of configure options, with the dictionary keys being the name of the config variable/option, <br/>
+        - `config_dict`: A dictionary of configure options, with the dictionary keys being the name of the config variable/option,
                          and the dictionary values being special config variable objects that contain the following properties:
             - `name`:  The name of the config option/variable.  This is what is used as the key in the `config_dict` dictionary
             - `desc`:  A text description of what this particular config option is, and what sort of values the config option should have.
