@@ -22,6 +22,9 @@ Motivated by the Singletrack project (a precursor to [SIMA](https://sima.ucar.ed
 In order to continue to allow CAM to grow without an ever increasing cost of bringing in new features, CAM must be more modular. A classic example is chemistry which ACOM would like to make modular but which is currently entwined with CAM in many areas (e.g., code in CAM repository, extensive configuration code dedicated to chemistry, extensive namelist building code and data dedicated to chemistry, large number of use cases containing chemistry configuration data). The new CAM infrastructure contains features to increase modularity.
 - Support for multiple namelists. This allows modular components to contain their own namelist (run-time configuration options). The active namelists are combined to produce atm_in.
 - Flexible handling of constituent information. Modular components can provide constituent information via metadata (if component is a CCPP scheme) or at run time.
+
+Modularity will allow CAM to make move components to external repositories. This process cuts development costs for both CAM and for the component (e.g., as has happened with PUMAS).
+
 ## Run-time data checking
 CAM needs data to run but the data needs vary with the simulation. The new infrastructure facilitates this.
 - Before running physics, the new infrastructures queries the physics suite as to what input fields are required (using a CCPP interface). Then it makes sure that all of these fields have been initialized or reads the values from the initial data file. Any uninitialized fields that are not found on the initial data file will trigger a run-time error.
