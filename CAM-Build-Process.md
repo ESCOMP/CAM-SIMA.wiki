@@ -11,7 +11,19 @@ In order to describe the build process, we need to define several source and bui
 1. Create a `ConfigCAM` object, used to store build configuration information. Code in `<srcroot>/cime_config/cam_config.py`
     - Inputs:
         - `<case>`: A CIME case object
-        - `<case_log>`: A python logger
+        - `<case_log>`: A python logger, which is usually created by CIME itself.
+    - Outputs:
+        - `config_dict`: A dictionary of configure options, with the dictionary keys being the name of the config variable/option, <br/>
+                         and the dictionary values being special config variable objects that contain the following properties:
+            - `name`:  The name of the config option/variable.  This is what is used as the key in the `config_dict` dictionary
+            - `desc`:  A text description of what this particular config option is, and what sort of values the config option should have.
+            - `value`: The value of that config option/variable.  Currently can only be an integer, string, or list of integers or strings.
+            - `valid_vals`: Optional property that contains either a list or range of valid values for this particular config entry.
+            - `valid_type`:  Optional property for a list-type config option that states what data type the list elements can have.
+            - `is_nml_attr`:  Logical that states whether this config option can be used an XML attribute in a namelist definition file.
+    - Additional info: <br/>
+        1. The `ConfigCAM` object also has various built-in methods that are used to call other steps in the build workflow, change the value of a given config variable, or print extra config info to the provided python logger.  
+        2.  The `ConfigCAM` object currently has no uses outside `buildnml` and `buildlib`, and so is not saved after those steps are complete.
 2. Generate CAM source code. This sequence has several steps, each of which is performed if any of its inputs has changed.
     1. Create or read in a `BuildCacheCAM` object (`<srcroot>/cime_config/cam_build_cache.py`).
         - `<build_cache>`: an optional cache file (created by previous build). This file is created in the the case build directory (bld/atm/obj).
