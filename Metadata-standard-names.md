@@ -318,6 +318,7 @@ Note that appending '_on_previous_timestep' to standard_names in this section yi
 * `water_vapor_specific_humidity`: Water vapor specific humidity (ratio of water vapor mass to the mass of moist air)
     * `real(kind=kind_phys)`: units = kg kg-1
 * `water_vapor_mixing_ratio_wrt_dry_air`: Ratio of water vapor mass to the mass of dry air
+    * `real(kind=kind_phys)`: unites = kg kg-1
 * `mole_fraction_of_water_vapor`: Mole fraction of water vapor
     * `real(kind=kind_phys)`: units = mole mole-1
 * `cloud_liquid_water_mixing_ratio_wrt_moist_air`: Ratio of cloud liquid water mass to the mass of moist air
