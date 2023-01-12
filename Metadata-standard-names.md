@@ -311,6 +311,9 @@ Note that appending '_on_previous_timestep' to standard_names in this section yi
 * `total_precipitation_rate_at_surface`: Total precipitation rate at surface
     * `real(kind=kind_phys)`: units = m s-1
 ## constituents
+
+Please note that in the standard names below `moist_air` refers to dry air + water vapor.
+
 * `number_of_chemical_species`: Number of chemical species
     * `integer(kind=kind_phys)`: units = count
 * `number_of_tracers`: Number of tracers
