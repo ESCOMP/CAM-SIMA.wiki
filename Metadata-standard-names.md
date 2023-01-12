@@ -315,17 +315,22 @@ Note that appending '_on_previous_timestep' to standard_names in this section yi
     * `integer(kind=kind_phys)`: units = count
 * `number_of_tracers`: Number of tracers
     * `integer(kind=kind_phys)`: units = count
-* `water_vapor_specific_humidity`: Water vapor specific humidity
+* `water_vapor_specific_humidity`: Water vapor specific humidity (ratio of water vapor mass to the mass of moist air)
     * `real(kind=kind_phys)`: units = kg kg-1
+* `water_vapor_mixing_ratio_wrt_dry_air`: Ratio of water vapor mass to the mass of dry air
 * `mole_fraction_of_water_vapor`: Mole fraction of water vapor
     * `real(kind=kind_phys)`: units = mole mole-1
-* `cloud_liquid_water_mixing_ratio_of_moist_air`: Cloud liquid water mixing ratio of moist air
+* `cloud_liquid_water_mixing_ratio_wrt_moist_air`: Ratio of cloud liquid water mass to the mass of moist air
     * `real(kind=kind_phys)`: units = kg kg-1
-* `cloud_liquid_water_mixing_ratio`: Cloud liquid water mixing ratio
+* `cloud_liquid_water_mixing_ratio_wrt_dry_air`: Ratio of cloud liquid water mass to the mass of dry air
     * `real(kind=kind_phys)`: units = kg kg-1
-* `cloud_ice_mixing_ratio`: Ratio of the mass of ice to the mass of dry air
+* `cloud_ice_mixing_ratio_wrt_moist_air`: Ratio of the mass of cloud ice to the mass of moist air
     * `real(kind=kind_phys)`: units = kg kg-1
-* `rain_water_mixing_ratio`: Rain water mixing ratio
+* `cloud_ice_mixing_ratio_wrt_dry_air`: Ratio of the mass of cloud ice to the mass of dry air
+    * `real(kind=kind_phys)`: units = kg kg-1
+* `rain_water_mixing_ratio_wrt_moist_air`: Ratio of the mass of rain water to the mass of moist air
+    * `real(kind=kind_phys)`: units = kg kg-1
+* `rain_water_mixing_ratio_wrt_dry_air`: Ratio of the mass of rain water to the mass of dry air
     * `real(kind=kind_phys)`: units = kg kg-1
 * `volume_mixing_ratio_ch4`: CH4 volume mixing ratio
     * `real(kind=kind_phys)`: units = kg kg-1
