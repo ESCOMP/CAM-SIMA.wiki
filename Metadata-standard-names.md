@@ -72,6 +72,7 @@ Currently, the only dimension which supports all six dimension types is horizont
     * `real(kind=kind_phys)`: units = 1
 * `density_of_dry_air_at_stp`: density of dry air at STP
     * `real(kind=kind_phys)`: units = kg m-3
+    * IC file input names: RHO, cnst_RHO
 * `density_of_liquid_water_at_0c`: density of liquid water at 0C
     * `real(kind=kind_phys)`: units = kg m-3
 * `freezing_point_of_water`: Freezing point of water
@@ -181,12 +182,15 @@ Currently, the only dimension which supports all six dimension types is horizont
 ## coordinates
 * `latitude`: Latitude
     * `real(kind=kind_phys)`: units = radians
+    * IC file input names: lat
 * `longitude`: Longitude
     * `real(kind=kind_phys)`: units = radians
+    * IC file input names: lon
 * `gravitational_acceleration`: Gravitational acceleration
     * `real(kind=kind_phys)`: units = m s-2
 * `cell_area`: Cell area
     * `real(kind=kind_phys)`: units = steradian
+    * IC file input names: area
 * `cell_weight`: Cell weight
     * `real(kind=kind_phys)`: units = none
 ## state_variables
@@ -195,6 +199,7 @@ Note that appending '_on_previous_timestep' to standard_names in this section yi
     * `physics_state(kind=kind_phys)`: units = none
 * `timestep_for_physics`: Timestep for physics
     * `integer(kind=kind_phys)`: units = s
+    * IC file input names: mdt
 * `total_tendency_of_physics`: Total tendency of physics
     * `physics_tend(kind=kind_phys)`: units = none
 * `air_pressure_at_top_of_atmosphere_model`: Air pressure at top of atmosphere model
@@ -203,54 +208,76 @@ Note that appending '_on_previous_timestep' to standard_names in this section yi
     * `real(kind=kind_phys)`: units = Pa
 * `surface_air_pressure`: Surface air pressure
     * `real(kind=kind_phys)`: units = Pa
+    * IC file input names: ps, state_ps
 * `surface_pressure_of_dry_air`: Surface pressure of dry air
     * `real(kind=kind_phys)`: units = Pa
+    * IC file input names: psdry, state_psdry
 * `geopotential_at_surface`: Geopotential at surface
     * `real(kind=kind_phys)`: units = m2 s-2
+    * IC file input names: phis, state_phis
 * `air_temperature`: Air temperature
     * `real(kind=kind_phys)`: units = K
+    * IC file input names: T, state_t
 * `air_temperature_on_previous_timestep`: Air temperature on previous timestep
     * `real(kind=kind_phys)`: units = K
 * `x_wind`: Horizontal wind in a direction perdendicular to y_wind
     * `real(kind=kind_phys)`: units = m s-1
+    * IC file input names: u, state_u
 * `y_wind`: Horizontal wind in a direction perdendicular to x_wind
     * `real(kind=kind_phys)`: units = m s-1
+    * IC file input names: v, state_v
 * `dry_static_energy`: Dry static energy Content of Atmosphere Layer
     * `real(kind=kind_phys)`: units = J kg-1
+    * IC file input names: s, state_s
 * `lagrangian_vertical_coordinate`: flag indicating if vertical coordinate is lagrangian
     * `logical(kind=)`: units = flag
 * `lagrangian_tendency_of_air_pressure`: Vertical pressure velocity
     * `real(kind=kind_phys)`: units = Pa s-1
+    * IC file input names: omega, state_omega
 * `air_pressure`: Midpoint air pressure
     * `real(kind=kind_phys)`: units = Pa
+    * IC file input names: pmid, state_pmid
 * `air_pressure_of_dry_air`: Dry midpoint pressure
     * `real(kind=kind_phys)`: units = Pa
+    * IC file input names: pmiddry, state_pmiddry
 * `pressure_thickness`: Pressure thickness
     * `real(kind=kind_phys)`: units = Pa
+    * IC file input names: pdel, state_pdel
 * `pressure_thickness_of_dry_air`: Pressure thickness of dry air
     * `real(kind=kind_phys)`: units = Pa
+    * IC file input names: pdeldry, state_pdeldry
 * `reciprocal_of_pressure_thickness`: Reciprocal of pressure thickness
     * `real(kind=kind_phys)`: units = Pa-1
+    * IC file input names: rpdel, state_rpdel
 * `reciprocal_of_pressure_thickness_of_dry_air`: Reciprocal of pressure thickness of dry air
     * `real(kind=kind_phys)`: units = Pa-1
+    * IC file input names: rpdeldry, state_rpdeldry
 * `ln_of_air_pressure`: Ln of air pressure
     * `real(kind=kind_phys)`: units = 1
+    * IC file input names: lnpmid, state_lnpmid
 * `log_of_air_pressure_of_dry_air`: Log of air pressure of dry air
     * `real(kind=kind_phys)`: units = Pa
+    * IC file input names: lnpmiddry, state_lnpmiddry
 * `inverse_exner_function_wrt_surface_pressure`: inverse exner function w.r.t. surface pressure, (ps/p)^(R/cp)
     * `real(kind=kind_phys)`: units = 1
+    * IC file input names: exner, state_exner
 * `geopotential_height`: Geopotential height
     * `real(kind=kind_phys)`: units = m
+    * IC file input names: zm, state_zm
 * `constituent_mixing_ratio`: Constituent mixing ratio
     * `real(kind=kind_phys)`: units = kg/kg moist or dry air depending on type
 * `air_pressure_at_interface`: Air pressure at interface
     * `real(kind=kind_phys)`: units = Pa
+    * IC file input names: pint, state_pint
 * `air_pressure_of_dry_air_at_interface`: Air pressure of dry air at interface
     * `real(kind=kind_phys)`: units = Pa
+    * IC file input names: pintdry, state_pintdry
 * `ln_of_air_pressure_at_interface`: Ln of air pressure at interface
     * `real(kind=kind_phys)`: units = 1
+    * IC file input names: lnpint, state_lnpint
 * `ln_of_air_pressure_of_dry_air_at_interface`: Ln of air pressure of dry air at interface
     * `real(kind=kind_phys)`: units = 1
+    * IC file input names: lnpintdry, state_lnpintdry
 * `largest_model_top_pressure_that_allows_molecular_diffusion`: Largest model top pressure that allows molecular diffusion
     * `real(kind=kind_phys)`: units = Pa
 * `flag_for_molecular_diffusion`: Flag for molecular diffusion
@@ -259,30 +286,38 @@ Note that appending '_on_previous_timestep' to standard_names in this section yi
     * `logical(kind=kind_phys)`: units = flag
 * `geopotential_height_at_interface`: Geopotential height at interface
     * `real(kind=kind_phys)`: units = m
+    * IC file input names: zi, state_zi
 * `column_integrated_total_kinetic_and_static_energy_of_initial_state`: Column integrated total kinetic and static energy of initial state
     * `real(kind=kind_phys)`: units = J m-2
+    * IC file input names: te_ini, state_te_ini
 * `column_integrated_total_kinetic_and_static_energy_of_current_state`: Column integrated total kinetic and static energy of current state
     * `real(kind=kind_phys)`: units = J m-2
+    * IC file input names: te_cur, state_te_cur
 * `column_integrated_total_water_of_initial_state`: Column integrated total water of initial state
     * `real(kind=kind_phys)`: units = kg m-2
+    * IC file input names: tw_ini, state_tw_ini
 * `column_integrated_total_water_of_current_state`: Column integrated total water of current state
     * `real(kind=kind_phys)`: units = kg m-2
+    * IC file input names: tw_cur, state_tw_cur
 * `tendency_of_temperature`: Change in temperature from a parameterization
     * `real(kind=kind_phys)`: units = K s-1
-* `total_tendency_of_air_temperature`: Total change in temperature from a                               physics suite
+* `tendency_of_air_temperature_due_to_model_physics`: Total change in temperature from a                               physics suite
     * `real(kind=kind_phys)`: units = K s-1
+    * IC file input names: dTdt, tend_dtdt
 * `tendency_of_potential_temperature`: Change in potential temperature from a parameterization
     * `real(kind=kind_phys)`: units = K s-1
 * `total_tendency_of_potential_temperature`: Total tendency of potential temperature
     * `real(kind=kind_phys)`: units = K s-1
 * `tendency_of_x_wind`: Change in x wind from a parameterization
     * `real(kind=kind_phys)`: units = m s-2
-* `total_tendency_of_x_wind`: Total tendency of x wind
+* `tendency_of_x_wind_due_to_model_physics`: Total tendency of x wind
     * `real(kind=kind_phys)`: units = m s-2
+    * IC file input names: dudt, tend_dudt
 * `tendency_of_y_wind`: Change in y wind from a parameterization
     * `real(kind=kind_phys)`: units = m s-2
-* `total_tendency_of_y_wind`: Total tendency of y wind
+* `tendency_of_y_wind_due_to_model_physics`: Total tendency of y wind
     * `real(kind=kind_phys)`: units = m s-2
+    * IC file input names: dvdt, tend_dvdt
 * `surface_energy_flux`: Surface energy flux
     * `real(kind=kind_phys)`: units = W m-2
 * `cumulative_boundary_flux_of_total_energy`: Cumulative boundary flux of total energy
@@ -318,44 +353,63 @@ Please note that in the standard names below `moist_air` refers to dry air + wat
     * `integer(kind=kind_phys)`: units = count
 * `number_of_tracers`: Number of tracers
     * `integer(kind=kind_phys)`: units = count
-* `water_vapor_specific_humidity`: Water vapor specific humidity (ratio of water vapor mass to the mass of moist air)
+* `specific_humidity`: Water vapor specific humidity (ratio of water vapor mass to the mass of moist air)
     * `real(kind=kind_phys)`: units = kg kg-1
+    * IC file input names: Q, cnst_Q
 * `water_vapor_mixing_ratio_wrt_dry_air`: Ratio of water vapor mass to the mass of dry air
     * `real(kind=kind_phys)`: unites = kg kg-1
 * `mole_fraction_of_water_vapor`: Mole fraction of water vapor
     * `real(kind=kind_phys)`: units = mole mole-1
 * `cloud_liquid_water_mixing_ratio_wrt_moist_air`: Ratio of cloud liquid water mass to the mass of moist air
     * `real(kind=kind_phys)`: units = kg kg-1
+    * IC file input names: CLDLIQ, cnst_CLDLIQ
 * `cloud_liquid_water_mixing_ratio_wrt_dry_air`: Ratio of cloud liquid water mass to the mass of dry air
     * `real(kind=kind_phys)`: units = kg kg-1
 * `cloud_ice_mixing_ratio_wrt_moist_air`: Ratio of the mass of cloud ice to the mass of moist air
     * `real(kind=kind_phys)`: units = kg kg-1
+    * IC file input names: CLDICE, cnst_CLDICE
 * `cloud_ice_mixing_ratio_wrt_dry_air`: Ratio of the mass of cloud ice to the mass of dry air
     * `real(kind=kind_phys)`: units = kg kg-1
 * `rain_water_mixing_ratio_wrt_moist_air`: Ratio of the mass of rain water to the mass of moist air
     * `real(kind=kind_phys)`: units = kg kg-1
+    * IC file input names: RAINQM, cnst_RAINQM
 * `rain_water_mixing_ratio_wrt_dry_air`: Ratio of the mass of rain water to the mass of dry air
+    * `real(kind=kind_phys)`: units = kg kg-1
+* `snow_water_mixing_ratio_wrt_moist_air`: Ratio of the mass of snow water to the mass of moist air
+    * `real(kind=kind_phys)`: units = kg kg-1
+    * IC file input names: SNOWQM, cnst_SNOWQM
+* `snow_water_mixing_ratio_wrt_dry_air`: Ratio of the mass of snow water to the mass of dry air
     * `real(kind=kind_phys)`: units = kg kg-1
 * `volume_mixing_ratio_ch4`: CH4 volume mixing ratio
     * `real(kind=kind_phys)`: units = kg kg-1
+    * IC file input names: ch4vmr
 * `volume_mixing_ratio_co`: CO volume mixing ratio
     * `real(kind=kind_phys)`: units = kg kg-1
+    * IC file input names: covmr
 * `volume_mixing_ratio_co2`: CO2 volume mixing ratio
     * `real(kind=kind_phys)`: units = kg kg-1
+    * IC file input names: co2vmr
 * `volume_mixing_ratio_ccl4`: CCL4 volume mixing ratio
     * `real(kind=kind_phys)`: units = kg kg-1
+    * IC file input names: ccl4vmr
 * `volume_mixing_ratio_cfc11`: CFC11 volume mixing ratio
     * `real(kind=kind_phys)`: units = kg kg-1
+    * IC file input names: f11vmr
 * `volume_mixing_ratio_cfc12`: CFC12 volume mixing ratio
     * `real(kind=kind_phys)`: units = kg kg-1
+    * IC file input names: f12vmr
 * `volume_mixing_ratio_cfc113`: CFC113 volume mixing ratio
     * `real(kind=kind_phys)`: units = kg kg-1
+    * IC file input names: f113vmr
 * `volume_mixing_ratio_cfc22`: CFC22 volume mixing ratio
     * `real(kind=kind_phys)`: units = kg kg-1
+    * IC file input names: f22vmr
 * `volume_mixing_ratio_o2`: O2 volume mixing ratio
     * `real(kind=kind_phys)`: units = kg kg-1
+    * IC file input names: o2vmr
 * `volume_mixing_ratio_n2o`: N2O volume mixing ratio
     * `real(kind=kind_phys)`: units = kg kg-1
+    * IC file input names: n2ovmr
 ## standard_variables
 Standard / required CCPP variables
 * `ccpp_error_message`: Error message for error handling in CCPP
