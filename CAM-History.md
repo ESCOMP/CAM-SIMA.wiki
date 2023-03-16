@@ -16,6 +16,7 @@ This document describes the implementation of CAM history in CAM. For informatio
 ## History initialization
 
 ### Reading and processing the history configuration
+- The allowable history configuration keywords are defined in cime_config/hist_config.py in `_HIST_CONFIG_ENTRY_TYPES`.
 
 ### Setting up the history data structures
 
