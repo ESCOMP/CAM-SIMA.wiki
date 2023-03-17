@@ -17,6 +17,8 @@ This document describes the implementation of CAM history in CAM. For informatio
 
 ### Reading and processing the history configuration
 - The allowable history configuration keywords are defined in cime_config/hist_config.py in `_HIST_CONFIG_ENTRY_TYPES`.
+- hist_config.py also contains the `HistoryVolConfig` class (all the info pertaining to a single history file), the `HistoryConfig` class (all the history configuration information including a `dict` of `HistoryVolConfig` objects), and helper classes.
+- The `HistoryConfig` object is created in buildnml out of entries in user_nl_cam and written to atm_in. 
 
 ### Setting up the history data structures
 
