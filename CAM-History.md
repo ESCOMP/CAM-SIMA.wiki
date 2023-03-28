@@ -22,6 +22,7 @@ This document describes the implementation of CAM history in CAM. For informatio
 - In order to ensure that all relevant runtime (namelist) values show up in atm_in, the `HistoryConfig` object must contain all the logic in setting default values.
 
 ### Setting up the history data structures
+History namelist information is read and history data structures are set up in src/history/cam_hist_file.F90
 
 ## Capturing history output
 
