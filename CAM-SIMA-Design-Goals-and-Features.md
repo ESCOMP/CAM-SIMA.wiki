@@ -1,4 +1,4 @@
-Motivated by the Singletrack project (a precursor to [SIMA](https://sima.ucar.edu/about)), the CAMDEN project was created to build a new CAM infrastructure to meet the SIMA science and computational needs. This page documents those needs and some of the features that implement them.
+Motivated by the Singletrack project (a precursor to [SIMA](https://sima.ucar.edu/about)), the CAM-SIMA project was created to build a new CAM infrastructure to meet the SIMA science and computational needs. This page documents those needs and some of the features that implement them.
 
 *Table of Contents*
 - [CAM needs to be more run-time configurable](#cam-needs-to-be-more-run-time-configurable)
