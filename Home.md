@@ -1,22 +1,22 @@
-Welcome to the Community Atmosphere Model (CAM) Developmental and Experimental iNfrastructure (CAMDEN) wiki!  This repository is a storage place and sandbox for new or experimental infrastructure additions and modifications to CAM that are still under development, and thus are not ready to be moved into the official CAM repository.
+Welcome to the Community Atmosphere Model (CAM) - System for Integrated Modeling of the Atmosphere (SIMA) wiki!  This repository is a storage place and sandbox for new and experimental infrastructure additions and modifications to CAM that will eventually become the basis for SIMA.
 
-## CAMDEN documentation
+## CAM-SIMA documentation
 
-- [Metadata Standard Names (v0.1.0)](https://github.com/NCAR/CAMDEN/wiki/Metadata-standard-names)
-- [CAMDEN Testing](https://github.com/NCAR/CAMDEN/wiki/CAMDEN-testing)
+- [Metadata Standard Names (v0.1.0)](https://github.com/ESCOMP/CAM-SIMA/wiki/Metadata-standard-names)
+- [CAM-SIMA Testing](https://github.com/ESCOMP/CAM-SIMA/wiki/CAM-SIMA-testing)
 - More coming soon!
 
-## CAMDEN development workflow
+## CAM-SIMA development workflow
 
-A CAMDEN development workflow should ideally follow the same workflow as CAM itself, which can be found here:
+A CAM-SIMA development workflow should ideally follow the same workflow as CAM itself, which can be found here:
 
 [CAM Development Workflow](https://github.com/ESCOMP/CAM/wiki/CAM-Development-Workflow-in-GitHub)
 
-However, it is possible that the CAMDEN workflow might diverge from CAM's in the future, depending on developer needs and preferences, at which point this page will be updated.
+However, it is possible that the CAM-SIMA workflow might diverge from CAM's in the future, depending on developer needs and preferences, at which point this page will be updated.
 
 ## Git and GitHub
 
-The links below are written for CAM, however, you should be able to use `NCAR` in place of `ESCCOMP` and `CAMDEN` in place of `CAM`.
+The links below are written for CAM, however, you should be able to use `CAM-SIMA` in place of `CAM`.
 
 - [Git and GitHub](https://github.com/ESCOMP/CAM/wiki/git-and-GitHub)
 - [Git and GitHub FAQ](https://github.com/ESCOMP/CAM/wiki/git-and-GitHub-FAQ)
