@@ -34,11 +34,11 @@ In order to describe the build process, we need to define several source and bui
         - Create namelist-reading module (to go with metadata file).
     1. Call the CCPP Framework to generate glue code (CAPS), (if required).
 
-## CAMDEN source and namelist generation (buildnml) workflow:
+## CAM-SIMA source and namelist generation (buildnml) workflow:
 
 ![buildnml workflow](CAMDEN_buildnml_workflow.jpg)
 
-The diagram above displays everything that occurs when CAMDEN's `buildnml` is called by CIME, which occurs after the user calls `preview_namelists`, `case.build`, or `case.submit`.
+The diagram above displays everything that occurs when CAM-SIMA's `buildnml` is called by CIME, which occurs after the user calls `preview_namelists`, `case.build`, or `case.submit`.
 
 All blue boxes represent source code, and are listed as "source file: function/object used", and all objects or functions that have a "+" are automatically tested whenever a Pull Request is opened, updated, or merged.  
 
