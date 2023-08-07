@@ -6,6 +6,7 @@ Welcome to the Community Atmosphere Model (CAM) - System for Integrated Modeling
 - [CAM-SIMA Run sequence](https://github.com/ESCOMP/CAM-SIMA/wiki/CAM-Run-Sequence)
 - [CAM-SIMA Testing](https://github.com/ESCOMP/CAM-SIMA/wiki/CAM-SIMA-testing)
 - [CAM-SIMA Coding Standards](https://github.com/ESCOMP/CAM-SIMA/wiki/CAM%E2%80%90SIMA-Coding-Standards)
+- [CAM-SIMA Tool Recommendations](https://github.com/ESCOMP/CAM-SIMA/wiki/CAM%E2%80%90SIMA-Tool-Recommendations)
 
 ## CAM-SIMA development workflow
 
