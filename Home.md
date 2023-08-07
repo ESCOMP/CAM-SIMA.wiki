@@ -1,10 +1,11 @@
 Welcome to the Community Atmosphere Model (CAM) - System for Integrated Modeling of the Atmosphere (SIMA) wiki!  This repository is a storage place and sandbox for new and experimental infrastructure additions and modifications to CAM that will eventually become the basis for SIMA.
 
-## CAM-SIMA documentation
+## CAM-SIMA developer documentation
 
-- [Metadata Standard Names (v0.1.0)](https://github.com/ESCOMP/CAM-SIMA/wiki/Metadata-standard-names)
+- [CAM-SIMA Build sequence](https://github.com/ESCOMP/CAM-SIMA/wiki/CAM-Build-Process)
+- [CAM-SIMA Run sequence](https://github.com/ESCOMP/CAM-SIMA/wiki/CAM-Run-Sequence)
 - [CAM-SIMA Testing](https://github.com/ESCOMP/CAM-SIMA/wiki/CAM-SIMA-testing)
-- More coming soon!
+- [CAM-SIMA Coding Standards](https://github.com/ESCOMP/CAM-SIMA/wiki/CAM%E2%80%90SIMA-Coding-Standards)
 
 ## CAM-SIMA development workflow
 
