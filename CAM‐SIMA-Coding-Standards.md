@@ -1,7 +1,5 @@
 This page contains a list of coding and tool standards for use with the CAM-SIMA project.
 
-# Coding Standards
-
 ## Python Coding Standards
 
 We expect all python code to pass with a perfect score (10) using `pylint` with [this version](https://github.com/ESCOMP/CAM-SIMA/blob/development/test/.pylintrc) of `pylintrc`.  However, external repos may have their own `pylintrc` version depending on their needs.
