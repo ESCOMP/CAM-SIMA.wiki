@@ -22,3 +22,4 @@ There is currently no agreed-upon standard for CAM-SIMA, but the following is a 
 
 MICM currently follows the [Google C++](https://google.github.io/styleguide/cppguide.html) Style Guide.
 
+[C++ Core Guidelines](http://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#main)
