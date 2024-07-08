@@ -1,4 +1,4 @@
-CAM History is the mechanism for configuring and generating diagnostic output from a model run. It is also used to generate initial-data files and aids in the model-restart process by saving the state of diagnostic fields whose processing window (e.g., averaging, standard deviation) crosses a restart-write cycle.
+CAM-SIMA History is the mechanism for configuring and generating diagnostic output from a model run. It is also used to generate initial-data files and aids in the model-restart process by saving the state of diagnostic fields whose processing window (e.g., averaging, standard deviation) crosses a restart-write cycle.
 
 This document describes the implementation of CAM history in CAM. For information on configuring CAM diagnostic output, please consult (_for the love of Barney, someone please write a configuration document_).
 
