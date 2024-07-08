@@ -75,6 +75,7 @@ hist_remove_fields</td>
 ![image](https://github.com/ESCOMP/CAM-SIMA/assets/26393487/709f3cd4-1473-42b2-a022-b83b87ca13dd)
 
 **Example**
+
 Take the following sample user_nl_cam:
 ```hist_add_avg_fields;h0: T, Q
 hist_output_frequency;h1: 5*ndays
