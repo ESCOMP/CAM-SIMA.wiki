@@ -18,7 +18,7 @@ This document describes the implementation of CAM-SIMA history in CAM-SIMA.
 ### Reading and processing the history configuration
 - The allowable history configuration keywords are defined in cime_config/hist_config.py in `_HIST_CONFIG_ENTRY_TYPES`.
   - Each of the keywords is configurable via the namelist (user_nl_cam)
-  - The syntax is /<keyword/>;/<volume/>: /<value/> (see examples below)
+  - The syntax is \<keyword\>;\<volume\>: \<value\> (see examples below)
   - Currently, these configuration keywords are as follows (the atm_in equivalent indicates how hist_config.py parses these into a namelist to be read by SIMA):
 <table>
   <tr>
