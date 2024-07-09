@@ -84,7 +84,7 @@ hist_add_inst_fields;h1: U
 hist_add_inst_fields;h1: V, Q
 hist_precision;h1: REAL64
 hist_filename_spec;h1: my-history-file%m-%d
-hist_write_nstep0;h1: .true.
+hist_write_nstep0;h1: .false.
 ```
 
 It will be parsed by hist_config.py and this will be the relevant section of atm_in:
