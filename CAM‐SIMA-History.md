@@ -48,7 +48,7 @@ hist_remove_fields</td>
   </tr>
   <tr>
     <td>hist_output_frequency</td>
-    <td>Specifies the frequency of writes to the volume. The syntax is “<integer>*<time_period>” where “time_period” can be: steps, seconds, minutes, hours, days, months, years. The closest CAM7 equivalent is “nhtfrq”.<br/>Defaults to “1*month” for h0 and “1*day” for all other volumes.</td>
+    <td>Specifies the frequency of writes to the volume. The syntax is “&lt;integer&gt;*&lt;time_period&gt;” where “time_period” can be: steps, seconds, minutes, hours, days, months, years. The closest CAM7 equivalent is “nhtfrq”.<br/>Defaults to “1*month” for h0 and “1*day” for all other volumes.</td>
     <td>&hist_file_config_nl<br/>&ensp;hist_output_frequency
   </tr>
   <tr>
@@ -63,7 +63,7 @@ hist_remove_fields</td>
   </tr>
   <tr>
     <td>hist_filename_template</td>
-    <td>Specifies the template for the filename for the volume.<br/>Defaults to “%c.cam.%u.%y-%m-%d-%s.nc” where “%c” is the case name, “%u” is the volume, “%y” is the year, “%m” is the month, “%d” is the day, and “%s” is the seconds</td>
+    <td>Specifies the template for the filename for the volume.<br/>Defaults to “%c.cam.%u.%y-%m-%d-%s.nc” where “%c” is the case name, “%u” is the volume, “%y” is the year, “%m” is the month, “%d” is the day, and “%s” is the number of seconds since midnight GMT, with the timestamp itself representing the model time when the file is created.</td>
     <td>&hist_file_config_nl<br/>&ensp;hist_filename_spec
   </tr>
 </table>
