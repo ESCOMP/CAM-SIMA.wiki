@@ -205,7 +205,7 @@ The bolded step #3 above occurs any time the criteria for #1 is satisfied. At th
 ```
   call hist_configs(file_idx)%write_time_dependent_variables(file_idx, restart)
 ```
-It is during this call that we increment the number of samples written for this volume and actual write the data held within the buffer(s) to the netcdf file (as well as the time-dependent metadata for the fields).
+It is during this call that we increment the number of samples written for this volume and actually write the data held within the buffer(s) to the netcdf file (as well as the time-dependent metadata for the fields).
 
 ## Defining history restart files
 _Restarts not yet implemented in CAM-SIMA_
