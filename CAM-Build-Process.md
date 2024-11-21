@@ -1,1 +1,0 @@
-Build process documentation has been moved! See [the new page](https://escomp.github.io/CAM-SIMA-docs/design/cam-build-process/)

@@ -1,1 +1,0 @@
-The CAM-SIMA coding standards page/documentation has been moved [here](https://escomp.github.io/CAM-SIMA-docs/development/cam-coding-standards/)!

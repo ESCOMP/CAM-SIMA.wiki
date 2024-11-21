@@ -1,1 +1,0 @@
-The design goals and features documentation has been moved [here](https://escomp.github.io/CAM-SIMA-docs/design/sima-design-goals/)!

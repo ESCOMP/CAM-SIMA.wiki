@@ -1,1 +1,0 @@
-The CAM-SIMA testing page/documentation has been moved [here](https://escomp.github.io/CAM-SIMA-docs/development/cam-testing/)!

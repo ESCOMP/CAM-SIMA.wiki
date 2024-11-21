@@ -1,1 +1,0 @@
-The CAM-SIMA tool recommendations page has been moved [here](https://escomp.github.io/CAM-SIMA-docs/development/tool-recommendations/)!
