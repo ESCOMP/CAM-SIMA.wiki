@@ -40,6 +40,8 @@ cd /glade/derecho/scratch/$USER/fkessler_ne30pg3
 
 # baroclinic wave develops over ~12 days; turn off short-term archiving
 ./xmlchange STOP_OPTION=ndays,STOP_N=12,DOUT_S=FALSE
+# default wallclock time is 12h. Change to 30m
+./xmlchange JOB_WALLCLOCK_TIME=00:30:00
 
 ./case.build
 ./case.submit
